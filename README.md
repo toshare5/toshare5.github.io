@@ -1,4 +1,4 @@
-### 🚀最后更新时间: 2026-12-06 18:45:07
+### 🚀最后更新时间: 2026-12-07 18:47:54
 
 # Tolink 小火箭免费节点（Shadowrocket / iPhone）
 
@@ -17,7 +17,7 @@
 >🚀免费iOS小火箭订阅链接（Shadowrocket，iPhone / iPad 通用）
 
 ```
-https://D8bOlH.tosslk.xyz/7599e8e822c5b73f67fae97d59983df4
+https://dnXHjM.tosslk.xyz/42e56eaf0e1bfa153209fd13f7578a8d
 ```
 
 ## 先装好 Shadowrocket
